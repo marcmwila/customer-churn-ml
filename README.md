@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Churn Prediction
 
 ## Objective
@@ -19,3 +20,6 @@ Simulated dataset with customer demographics, account info, usage stats.
 2. Install dependencies: pip install -r requirements.txt
 3. Run notebook: notebooks/churn_analysis.ipynb
 4. Optional dashboard: streamlit run app.py
+=======
+# customer-churn-ml
+>>>>>>> d0d822b35d2211f566bf1dab08d64c0660ca745b
